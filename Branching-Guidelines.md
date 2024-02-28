@@ -10,7 +10,7 @@ When develop has enough features for our next release, we will fork a release br
 hotfix branches are for patching Production releases. It is the only branch that forks directly off main. When the fix is completed, it should be merged into both main and develop.
 Summary:
 1. A `develop` branch is created from `main`
-2. A release branch is created from `develop`
+2. A `release` branch is created from `develop`
 3. `Feature` branches are created from `develop`
 4. When a `feature` is complete it is merged into the `develop` branch
 5. When the `release` branch is done it is merged into `develop` and `main`
