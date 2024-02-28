@@ -1,9 +1,9 @@
-**main**: official release history (branch for production releases)\n
-**develop**: integration branch for features (branch for “next release” development)\n
-Supporting branch prefixes:\n
-**release/**\n
-**feature/**\n
-**hotfix/**\n
+**main**: official release history (branch for production releases)<br>
+**develop**: integration branch for features (branch for “next release” development)<br>
+Supporting branch prefixes:<br>
+**release/**<br>
+**feature/**<br>
+**hotfix/**<br>
 **fix/**
 
 When we work on a new feature, we will create it’s own branch. Instead of branching off main, we will branch off develop. When the feature is complete, it’s merged back into develop - never interacting directly with main.
